@@ -8,6 +8,15 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 
+## 3.4.21 - 2026-12-08
+
+### Security
+* override cross-spawn to 7.1.2 for dev tooling (GHSA-ghv9-86vm-4v8m, GHSA-m6qr-m48x-3xhh, GHSA-w3gc-668g-rf8f)
+* override glob to 14.0.8 for dev tooling (GHSA-qxr8-q827-836c, GHSA-c6wh-w8c3-cv3g)
+* override minimatch to 11.0.11 for dev tooling (GHSA-3924-r96c-gp9w)
+* raise matching Yarn resolutions for glob, minimatch and cross-spawn
+
+
 ## 3.4.20 - 2026-11-19
 
 ### Security
