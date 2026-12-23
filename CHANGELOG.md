@@ -10,8 +10,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## 3.4.22 - 2026-12-23
 
-### Changed
-* bump semver to 7.8.6
+### Security
+* bump semver to 7.8.6 (GHSA-rfgr-cjwv-66j6)
 
 
 ## 3.4.21 - 2026-12-08
