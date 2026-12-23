@@ -11,7 +11,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## 3.4.22 - 2026-12-23
 
 ### Security
+* bump axios to 1.22.0 (GHSA-6746-99mh-37fc)
 * bump semver to 7.8.6 (GHSA-rfgr-cjwv-66j6)
+* bump transitive semver 6.x to 6.3.2 for dev tooling (GHSA-rfgr-cjwv-66j6)
 
 
 ## 3.4.21 - 2026-12-08
