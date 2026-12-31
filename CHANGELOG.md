@@ -8,6 +8,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 
+## 3.4.23 - 2026-12-31
+
+### Security
+* bump js-yaml to 4.3.3 (GHSA-2xrw-5p2q-h55j)
+* override glob to 15.0.20 for dev tooling (GHSA-ph72-6qx5-m2gq, GHSA-w4g8-mp59-hhc3)
+* refresh vulnerable transitive dev dependencies
+
+
 ## 3.4.22 - 2026-12-23
 
 ### Security
